@@ -8,7 +8,7 @@
   --rule-strong: #c7d0da;
   --accent: #163c5a;
   --accent-hover: #0d2c44;
-  --ok: #1d6b4d;
+  --ok: #16704f;
   --warn: #8a6418;
   --danger: #8a2f2a;
   --field: #fbfcfe;
@@ -841,8 +841,10 @@ a {
 
 .status-text {
   display: inline-block;
-  font-size: 11.5px;
+  font-size: 12px;
+  font-weight: 500;
   letter-spacing: 0.03em;
+  font-variant-numeric: tabular-nums;
 }
 
 .status-text[data-tone="ok"] {
